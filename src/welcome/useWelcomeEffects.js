@@ -97,7 +97,8 @@ export function useWelcomeEffects(imageRef, plateRef, meshRef) {
         state.mod = mod;
         state.assets = await mod.loadLogoCycleAssets();
         if (generation !== state.generation) return;
-        mountLogo(0, generation);
+        state.index = mod.LOGO_CYCLE.findIndex(item => item.id === "grain");
+        mountLogo(state.index, generation);
         if (meshRef?.current) {
           extras.push(mod.mountMeshFlow(meshRef.current, {
             onReady: () => { if (generation === state.generation) setMeshOn(true); },

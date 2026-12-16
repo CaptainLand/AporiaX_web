@@ -15,22 +15,18 @@ const sizing = {
 
 export function mountMeshFlow(host, hooks) {
   const color = getShaderColorFromString;
-  const dark = host.ownerDocument.documentElement.getAttribute("data-theme") === "dark";
-  const colors = (dark
-    ? ["#132033", "#1a4466", "#245a86", "#16324a", "#2a6a96"]
-    : ["#eef6fc", "#c9e4f7", "#b3d8f3", "#9ecff0", "#d6ecfa"]
-  ).map(color);
+  const colors = ["#e0c4ff", "#ffcfd6", "#b3c4ff", "#f4e6ff", "#c2dcff"].map(color);
   return mountWelcomeShader(host, {
     fragmentShader: meshGradientFragmentShader,
-    maxPixels: 360_000,
+    maxPixels: 420_000,
     timeScale: 0.07,
     uniforms: {
       u_colors: colors,
       u_colorsCount: colors.length,
-      u_distortion: 0.55,
-      u_swirl: 0.22,
-      u_grainMixer: 0,
-      u_grainOverlay: 0,
+      u_distortion: 0.62,
+      u_swirl: 0.28,
+      u_grainMixer: 0.06,
+      u_grainOverlay: 0.1,
       ...sizing,
     },
     ...hooks,

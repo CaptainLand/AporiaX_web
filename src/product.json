@@ -1,0 +1,334 @@
+{
+  "roster": [
+    {
+      "id": "aporiax",
+      "avatar": "aporiax-folded-wing",
+      "name": [
+        "阿珀",
+        "AporiaX"
+      ],
+      "job": [
+        "统筹与协调",
+        "Lead & coordinate"
+      ],
+      "detail": [
+        "理解目标、拆解任务，协调专业角色，把过程与结果带回主对话。",
+        "Understands the goal, delegates focused work and brings progress and results back to the main conversation."
+      ]
+    },
+    {
+      "id": "scout",
+      "avatar": "scout",
+      "name": [
+        "探奇",
+        "Scout"
+      ],
+      "job": [
+        "探索与发现",
+        "Explore & discover"
+      ],
+      "detail": [
+        "阅读项目、梳理调用链，找到继续推进所需要的线索与上下文。",
+        "Explores the project, traces connections and finds the context needed for the next step."
+      ]
+    },
+    {
+      "id": "sentry",
+      "avatar": "sentry",
+      "name": [
+        "察微",
+        "Sentry"
+      ],
+      "job": [
+        "审查与识别风险",
+        "Review & spot risks"
+      ],
+      "detail": [
+        "从改动中寻找遗漏、冲突和潜在风险，帮助你看清需要留意的地方。",
+        "Reviews changes for omissions, conflicts and risks worth a closer look."
+      ]
+    },
+    {
+      "id": "checko",
+      "avatar": "checko",
+      "name": [
+        "验准",
+        "Checko"
+      ],
+      "job": [
+        "验证与检查结果",
+        "Verify & check results"
+      ],
+      "detail": [
+        "按任务条件检查结果，整理验证依据；没有验证的内容，不冒充已经通过。",
+        "Checks results against the task and keeps verification evidence distinct from assumptions."
+      ]
+    },
+    {
+      "id": "forge",
+      "avatar": "forge",
+      "name": [
+        "搭匠",
+        "Forge"
+      ],
+      "job": [
+        "构建与实现",
+        "Build & implement"
+      ],
+      "detail": [
+        "在分配的范围内实现功能与修改文件，独立工作可并行，有依赖时先等待。",
+        "Implements changes within the assigned scope. Independent work can run in parallel; dependencies wait."
+      ]
+    },
+    {
+      "id": "index",
+      "avatar": "index",
+      "name": [
+        "知序",
+        "Index"
+      ],
+      "job": [
+        "知识与记忆整理",
+        "Organize knowledge"
+      ],
+      "detail": [
+        "整理项目知识、决策与可复用经验，让需要的上下文更容易被找到。",
+        "Organizes project knowledge, decisions and reusable context so useful information is easier to find."
+      ]
+    }
+  ],
+  "copy": {
+    "zh": {
+      "showcaseKicker": "01 / 同屏工作台",
+      "showcaseTitle": "从一句话，\n到看得见的结果。",
+      "showcaseLead": "对话、文件、终端、浏览器与 Git，各在其位。和 Agent 一起推进工作，也在同一屏检查过程与产物。",
+      "light": "日间",
+      "dark": "夜间",
+      "themeLabel": "工作台外观",
+      "enlarge": "查看完整界面",
+      "showcaseNote": "真实软件界面 · 虚构项目与演示数据",
+      "workbenchAlt": "AporiaX 新版工作台，包含演示任务、主对话、文件改动与 Witness 行动记录",
+      "pillars": [
+        [
+          "本地工作区",
+          "在你授权的目录里工作"
+        ],
+        [
+          "代码与 Office",
+          "交付可以继续使用的文件"
+        ],
+        [
+          "过程可回看",
+          "记录、Diff 与检查点随手可查"
+        ]
+      ],
+      "teamKicker": "02 / 认识你的团队",
+      "teamTitle": "一位主管。\n五位各有所长的伙伴。",
+      "teamLead": "主 Agent 负责协调，专业角色各司其职。工位让分工和状态可见，不把协作藏在一句“正在处理”后面。",
+      "teamSelect": "了解专业角色",
+      "teamNote": "工位展示任务状态，并不代表所有角色一直在运行。专业角色也可在设置中按需配置。",
+      "teamChat": "想了解进度，也可以聊一聊。",
+      "teamChatBody": "在团队消息里私聊或进入工作群。聊天不直接执行任务；工作要求经确认后交给主 Agent 协调。",
+      "officeAlt": "演示项目中的 2.5D Agent 办公室，六位角色面向各自的电脑",
+      "workflowKicker": "03 / 一件事，完整地推进",
+      "workflowTitle": "不止得到回答。\n也看清它如何做到。",
+      "workflowLead": "不用猜 Agent 刚刚做了什么。按你的节奏，查看行动、检查交付，或回看可用的恢复点。",
+      "workflowLabel": "任务过程示例",
+      "steps": [
+        {
+          "id": "goal",
+          "number": "01",
+          "title": "说清目标",
+          "body": "选择工作区和模型，把你想完成的事情交给主 Agent。",
+          "image": "dialogue",
+          "alt": "演示任务中的主对话与目标描述"
+        },
+        {
+          "id": "actions",
+          "number": "02",
+          "title": "看见行动",
+          "body": "在执行记录与 Witness 中回看工具调用、角色分工和关键结果。",
+          "image": "route",
+          "alt": "新版执行记录页面，重点结果和可展开时间线"
+        },
+        {
+          "id": "deliver",
+          "number": "03",
+          "title": "检查交付",
+          "body": "打开代码、文档或网页，在侧栏预览；生成的是文件，不止是一段文字。",
+          "image": "sidebar-documents",
+          "alt": "演示文档在 AporiaX 侧栏中打开预览"
+        },
+        {
+          "id": "restore",
+          "number": "04",
+          "title": "保留回退的余地",
+          "body": "通过 Diff 审查改动，通过 Anchor 查看并恢复可用检查点。操作前先确认影响范围。",
+          "image": "anchor",
+          "alt": "Anchor 文件改动审查与检查点界面"
+        }
+      ],
+      "capabilitiesKicker": "04 / 按你的方式扩展",
+      "capabilitiesTitle": "工具可以更多。\n工作台不必更复杂。",
+      "capabilitiesLead": "把常用能力放进工作流，把权限留在你手里。",
+      "capabilitiesLabel": "工作台扩展能力",
+      "capabilities": [
+        {
+          "id": "extensions",
+          "title": "Skills 与 MCP",
+          "body": "接入现有工具与专业工作方法，让 Agent 在任务中按需使用。",
+          "image": "settings-extensions",
+          "alt": "Skills 与 MCP 扩展设置的演示界面"
+        },
+        {
+          "id": "knowledge",
+          "title": "项目知识",
+          "body": "按任务选择需要的项目知识，让决策和经验留得下来；不默认塞入整个知识库。",
+          "image": "knowledge",
+          "alt": "项目知识页面的演示内容"
+        },
+        {
+          "id": "personalization",
+          "title": "你的配色与空间",
+          "body": "日间、夜间之外，试试实验性自定义主题。调整基础配色，也能让 Agent 提交候选。",
+          "image": "personalization",
+          "alt": "个性化设置中的预设和自定义主题"
+        },
+        {
+          "id": "roles",
+          "title": "专业角色，由你定义",
+          "body": "手动配置或请 AI 协助设计。角色创建、修改、删除逐次确认，内置角色受到保护。",
+          "image": "roles-112",
+          "alt": "专业角色设置，包含角色色块和具体职责"
+        }
+      ],
+      "tools": [
+        "Word · Excel · PowerPoint",
+        "Git 与终端",
+        "浏览器与文件预览",
+        "自带 API / 本地模型"
+      ],
+      "permission": "能力可以扩展，权限不会随之放大。",
+      "permissionBody": "执行模式、审批和工作区外访问集中在设置管理。专业角色、Skills 与 MCP 仍受父任务授权边界约束。",
+      "startKicker": "从这里开始",
+      "startTitle": "下一件想做的事，\n交给 AporiaX。",
+      "privacy": "本地优先，不等于完全离线。使用外部模型时，相关任务内容会发送给你选择的模型服务。"
+    },
+    "en": {
+      "showcaseKicker": "01 / THE WORKBENCH",
+      "showcaseTitle": "From a conversation.\nTo something real.",
+      "showcaseLead": "Conversation, files, terminal, browser and Git, each in its place. Work alongside your agent and inspect the process and deliverables on the same screen.",
+      "light": "Daylight",
+      "dark": "Night",
+      "themeLabel": "Workbench appearance",
+      "enlarge": "Explore the full interface",
+      "showcaseNote": "Real application · Sample projects and demo data",
+      "workbenchAlt": "The current AporiaX workbench with a sample task, conversation, file changes and Witness actions",
+      "pillars": [
+        [
+          "Local workspace",
+          "Works in the directory you authorize"
+        ],
+        [
+          "Code & Office",
+          "Delivers files you can keep using"
+        ],
+        [
+          "A visible process",
+          "Actions, diffs and checkpoints within reach"
+        ]
+      ],
+      "teamKicker": "02 / MEET YOUR TEAM",
+      "teamTitle": "One lead.\nFive different strengths.",
+      "teamLead": "The main agent coordinates; specialists focus. The office makes responsibilities and task states visible, beyond a single “working” indicator.",
+      "teamSelect": "Meet the specialist agents",
+      "teamNote": "The office reflects task states, not a promise that every agent is always running. Configure specialists in Settings.",
+      "teamChat": "A conversation with your team.",
+      "teamChatBody": "Message a specialist or join the work group. Chat does not execute work directly; confirmed work requests go to the main agent.",
+      "officeAlt": "A sample 2.5D agent office with six characters facing their workstations",
+      "workflowKicker": "03 / FROM INTENT TO DELIVERY",
+      "workflowTitle": "More than an answer.\nA process you can follow.",
+      "workflowLead": "See what happened instead of guessing. Review actions, inspect deliverables and revisit available checkpoints at your own pace.",
+      "workflowLabel": "Example task workflow",
+      "steps": [
+        {
+          "id": "goal",
+          "number": "01",
+          "title": "Describe the goal",
+          "body": "Choose a workspace and a model, then tell the main agent what you want to accomplish.",
+          "image": "dialogue",
+          "alt": "A sample task goal in the main conversation"
+        },
+        {
+          "id": "actions",
+          "number": "02",
+          "title": "Follow the actions",
+          "body": "Review tool calls, delegated work and key results in the execution record and Witness.",
+          "image": "route",
+          "alt": "The refined execution record with key outcomes and a collapsible timeline"
+        },
+        {
+          "id": "deliver",
+          "number": "03",
+          "title": "Inspect the delivery",
+          "body": "Open code, documents or pages in the sidebar. The output is a file, not just a passage of text.",
+          "image": "sidebar-documents",
+          "alt": "A sample document open in the AporiaX sidebar"
+        },
+        {
+          "id": "restore",
+          "number": "04",
+          "title": "Keep a way back",
+          "body": "Review changes with Diff and inspect or restore available Anchor checkpoints. Confirm the affected scope first.",
+          "image": "anchor",
+          "alt": "Anchor file review and checkpoint interface"
+        }
+      ],
+      "capabilitiesKicker": "04 / MAKE IT YOURS",
+      "capabilitiesTitle": "More possibilities.\nThe same focused space.",
+      "capabilitiesLead": "Bring useful tools into your workflow. Keep the permissions in your hands.",
+      "capabilitiesLabel": "Workbench capabilities",
+      "capabilities": [
+        {
+          "id": "extensions",
+          "title": "Skills & MCP",
+          "body": "Connect tools and specialist workflows. Your agent can use them when the task calls for it.",
+          "image": "settings-extensions",
+          "alt": "A sample Skills and MCP settings screen"
+        },
+        {
+          "id": "knowledge",
+          "title": "Project knowledge",
+          "body": "Choose knowledge per task and keep useful decisions and context, without loading an entire knowledge base by default.",
+          "image": "knowledge",
+          "alt": "A sample project knowledge page"
+        },
+        {
+          "id": "personalization",
+          "title": "Your colors. Your space.",
+          "body": "Go beyond daylight and night with experimental custom themes, basic color controls and agent-designed candidates.",
+          "image": "personalization",
+          "alt": "Personalization settings with presets and custom themes"
+        },
+        {
+          "id": "roles",
+          "title": "Specialists you define",
+          "body": "Configure a role yourself or ask AI to help. Each create, edit or delete requires confirmation; built-ins stay protected.",
+          "image": "roles-112",
+          "alt": "Professional role settings showing role colors and responsibilities"
+        }
+      ],
+      "tools": [
+        "Word · Excel · PowerPoint",
+        "Git & terminal",
+        "Browser & file previews",
+        "Your API / local models"
+      ],
+      "permission": "More capabilities. The same permission boundary.",
+      "permissionBody": "Manage execution modes, approvals and outside-workspace access in Settings. Specialists, Skills and MCP remain within the parent task’s authority.",
+      "startKicker": "YOUR NEXT STEP",
+      "startTitle": "The next thing on your mind.\nStart with AporiaX.",
+      "privacy": "Local-first is not fully offline. When you use an external model, relevant task content is sent to the provider you choose."
+    }
+  }
+}
