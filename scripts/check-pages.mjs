@@ -11,7 +11,15 @@ assert.equal(checksumUrl, root+"/download/local-v"+version+"/SHA256SUMS-"+versio
 const routes = /(?:\/authorize\/desktop|\/auth\/|\/api\/|\/account\/|desktop_authorize|AuthProvider|Aporia Cloud|安装包准备中|Coming soon|VITE_APORIA_API_URL|登录 Aporia|创建账号|打开账户|releases\/latest)/i;
 const index = await readFile("dist/index.html","utf8");
 assert(index.includes('/AporiaX_web/assets/'), "Check the GitHub Pages base path");
-assert((await readFile("dist/guide/index.html","utf8")).includes('id="api-key"'));
+const guide = await readFile("dist/guide/index.html","utf8");
+const markdown = await readFile("dist/guide/AporiaX-使用教程.md","utf8");
+const chapters = Array.from(markdown.matchAll(/<a id="([a-z-]+)"><\/a>/g), m => m[1]);
+assert(chapters.includes("api-key"), "Desktop API help link must still work");
+assert.deepEqual(Array.from(guide.matchAll(/<h2 id="([a-z-]+)"/g), m => m[1]), chapters);
+assert(guide.includes("Local " + version) && markdown.includes("Local " + version), "Review the Local guide for this release");
+const pictures = Array.from(markdown.matchAll(/!\[.*?\]\((assets\/[^)]+)\)/g), m => m[1]);
+assert.deepEqual(Array.from(guide.matchAll(/<figure>[^]*?<img [^>]*src="(assets\/[^"]+)"/g), m => m[1]), pictures);
+for (const image of pictures) await access(join("dist/guide", image));
 for (const name of await readdir("dist",{recursive:true})) {
   if (!/\.(?:html|css|js|md|json)$/.test(name)) continue;
   const text = await readFile(join("dist",name),"utf8");
