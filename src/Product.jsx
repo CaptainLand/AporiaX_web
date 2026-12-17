@@ -1,8 +1,7 @@
 import { useState } from "react";
-import { roster } from "./product.json";
+import Collaboration from "./Collaboration.jsx";
 
 const asset = name => import.meta.env.BASE_URL + "product/" + name + ".png";
-const colors = ["#20adeb","#1672e6","#70334f","#e8c523","#ed655d","#167980"];
 
 function Screen({item, t, caption, dark}) {
   const src = asset(item.image);
@@ -49,11 +48,8 @@ function Tabs({t, workflow = false}) {
   </>;
 }
 
-export default function Product({ t, zh }) {
+export default function Product({ t }) {
   const [dark,setDark] = useState(false);
-  const [role,setRole] = useState(0);
-  const i = zh ? 0 : 1;
-  const person = roster[role];
   return <div className="axp-product axi-product">
     <section className="axi-showcase axi-shell" id="product">
       <Heading t={t} name="showcase"/>
@@ -66,30 +62,7 @@ export default function Product({ t, zh }) {
       <Screen item={{image:dark ? "dialogue-dark" : "dialogue", alt:t.workbenchAlt}} t={t} dark={dark} />
       <dl className="axi-pillars">{t.pillars.map(([title,body])=><div key={title}><dt>{title}</dt><dd>{body}</dd></div>)}</dl>
     </section>
-    <section className="axi-team axi-shell" id="team">
-      <div className="axi-team-stage">
-        <div className="axi-team-intro">
-          <p className="axi-kicker">{t.teamKicker}</p><h2>{t.teamTitle}</h2>
-          <p className="axi-lead">{t.teamLead}</p><p className="axi-team-note">{t.teamNote}</p>
-        </div>
-        <figure className="axi-office">
-          <div className="axi-office-viewport"><img src={asset("agent-office-dark-112")} alt={t.officeAlt} loading="lazy" width="1600" height="1000"/></div>
-          <figcaption>{t.showcaseNote}</figcaption>
-        </figure>
-        <div className="axi-roster" role="group" aria-label={t.teamSelect}>
-          {roster.map((p,j)=><button key={p.id} aria-pressed={role===j} onClick={()=>setRole(j)}>
-            <span className="axi-roster-swatch" style={{backgroundColor:colors[j]}}/>
-            <strong>{p.name[i]}</strong><span>{p.job[i]}</span>
-          </button>)}
-        </div>
-        <div className="axi-person-detail" aria-live="polite">
-          <span className="axi-role-marker">0{role+1} / 06</span>
-          <div><h3>{person.name[i]}<span>{person.job[i]}</span></h3><p>{person.detail[i]}</p></div>
-        </div>
-      </div>
-      <div className="axi-team-chat"><span>☵</span><h3>{t.teamChat}</h3><p>{t.teamChatBody}</p>
-        <a href={asset("team-messages-112")} aria-label={t.enlarge} target="_blank" rel="noreferrer">↗</a></div>
-    </section>
+    <Collaboration t={t}/>
     <section className="axi-workflow axi-shell" id="workflow">
       <Heading t={t} name="workflow"/><div className="axi-workflow-layout"><Tabs workflow t={t}/></div>
     </section>

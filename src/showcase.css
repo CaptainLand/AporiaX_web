@@ -37,34 +37,6 @@
 .axi-pillars>div:first-child{padding-left:0}
 .axi-pillars dt{font-size:14px;font-weight:620;margin-bottom:6px}
 .axi-pillars dd{color:var(--intro-muted);font-size:12px;line-height:1.7}
-.axi-team{padding-top:108px}
-.axi-team-stage{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:30px 28px;padding:44px;border-radius:32px;background:var(--intro-dark);color:#f3f4f5;overflow:hidden}
-.axi-team .axi-kicker{color:#a6adb5}
-.axi-team h2{font-size:clamp(28px,2.8vw,40px)}
-.axi-team-intro>.axi-lead{margin-top:22px;color:#bdc3ca;font-size:13px}
-.axi-product .axi-team-note{margin-top:22px;color:#9fa7b0;font-size:11px;line-height:1.9}
-.axi-office{min-width:0;align-self:center}
-.axi-office-viewport{position:relative;aspect-ratio:1.42;overflow:hidden;border-radius:20px;background:#14171b}
-.axi-office-viewport img{position:absolute;width:128%;max-width:none;height:auto;left:-23%;top:-15%}
-.axi-office figcaption{padding:12px 0 0;font-size:10px;color:#9fa7b0;text-align:right}
-.axi-roster{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;grid-column:1 / -1}
-.axi-roster button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:15px 6px 12px;color:#e3e7ec;border:0;border-radius:18px;background:#1b1f24;cursor:pointer;min-width:0;transition:background .18s}
-.axi-roster button:hover{background:#252a31}
-.axi-roster button[aria-pressed=true]{background:#2b3139}
-.axi-roster .axi-roster-swatch{width:62px;height:62px;flex:0 0 auto;border-radius:17px;margin-bottom:3px}
-.axi-roster strong{font-size:13px;font-weight:600}
-.axi-roster button>span{color:#b0b8c1;font-size:10px;line-height:1.5}
-.axi-roster button[aria-pressed=true]>strong{color:#83bdff}
-.axi-person-detail{grid-column:1 / -1;display:grid;grid-template-columns:80px minmax(0,1fr);gap:16px;min-height:80px;align-items:start;padding-top:4px}
-.axi-role-marker{color:#9fa7b0;font-size:11px;padding-top:5px;letter-spacing:.1em}
-.axi-person-detail h3{font-size:17px}
-.axi-person-detail h3 span{color:#aeb6c0;font-size:11px;margin-left:16px;font-weight:400;letter-spacing:0}
-.axi-person-detail p{font-size:12px;color:#bdc3ca;margin-top:6px;max-width:760px}
-.axi-team-chat{display:grid;grid-template-columns:28px 240px minmax(0,1fr) 36px;align-items:center;gap:18px;padding:30px 18px 0}
-.axi-team-chat>svg{color:var(--intro-muted)}
-.axi-team-chat h3{font-size:15px}
-.axi-team-chat p{font-size:12px;color:var(--intro-muted)}
-.axi-team-chat a{width:36px;height:36px;display:grid;place-items:center;color:var(--intro-ink);background:#e9ebee;border-radius:50%}
 .axi-workflow{padding-top:112px}
 .axi-workflow-layout{display:grid;grid-template-columns:minmax(0,.68fr) minmax(0,1.5fr);gap:38px;align-items:start}
 .axi-steps{display:flex;flex-direction:column;gap:8px}
@@ -126,14 +98,8 @@
 @media(min-width:1500px){.axi-product h2{font-size:49px}
 }
 @media(max-width:1000px){.axi-section-head{gap:32px}
-.axi-team-stage{padding:32px;grid-template-columns:1fr 1.2fr;gap:28px}
-.axi-team h2{font-size:30px}
-.axi-team-chat{grid-template-columns:28px minmax(0,1fr) 36px;gap:16px}
-.axi-team-chat p{grid-column:2}
-.axi-team-chat a{grid-column:3;grid-row:1 / 3}
 .axi-workflow-layout{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:22px}
 .axi-capability-stage{gap:20px;padding:24px}
-.axi-person-detail{grid-template-columns:64px minmax(0,1fr)}
 }
 @media(max-width:760px){.axi-shell{width:calc(100% - 40px)}
 .axi-showcase{padding-top:64px}
@@ -144,15 +110,6 @@
 .axi-pillars>div{padding-inline:0}
 .axi-pillars dt{font-size:12px}
 .axi-pillars dd{font-size:11px}
-.axi-team-stage{grid-template-columns:1fr;border-radius:26px;padding:26px;gap:26px}
-.axi-team-intro>.axi-lead{margin-top:18px}
-.axi-product .axi-team-note{margin-top:16px}
-.axi-office-viewport{aspect-ratio:1.7}
-.axi-roster{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.axi-roster button{padding-block:14px 12px}
-.axi-person-detail{min-height:115px}
-.axi-person-detail h3 span{display:block;margin:5px 0 0}
-.axi-team-chat{padding-inline:0}
 .axi-workflow-layout{grid-template-columns:1fr;gap:26px}
 .axi-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .axi-steps button{padding:15px 13px;gap:8px;grid-template-columns:22px minmax(0,1fr)}
@@ -181,14 +138,6 @@
 .axi-screen figcaption a{max-width:100px}
 .axi-product .axi-pillars{gap:14px!important;padding-top:26px}
 .axi-pillars dd{font-size:10px}
-.axi-team-stage{padding:23px 18px;border-radius:22px}
-.axi-roster .axi-roster-swatch{width:54px;height:54px;border-radius:14px}
-.axi-roster strong{font-size:12px}
-.axi-roster button>span{font-size:9px}
-.axi-person-detail{grid-template-columns:42px minmax(0,1fr);gap:12px;min-height:145px}
-.axi-person-detail p{font-size:11px}
-.axi-team-chat h3{font-size:14px}
-.axi-team-chat p{font-size:11px}
 .axi-steps button{display:block;padding:13px 11px}
 .axi-step-number{display:block;margin-bottom:7px}
 .axi-steps strong{font-size:12px}

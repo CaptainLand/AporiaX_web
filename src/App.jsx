@@ -45,7 +45,7 @@ export default function App({ logo }) {
       <Brand />
       <nav className="nav-links">
         <a href="#product">{zh ? "工作台" : "Workspace"}</a>
-        <a href="#team">{zh ? "团队" : "Team"}</a>
+        <a href="#team">{zh ? "协作" : "Subagents"}</a>
         <a href="#principles">{zh ? "能力" : "Features"}</a>
         <a href="#download">{zh ? "下载" : "Download"}</a>
         <a href={guide}>{guideText}</a>
@@ -54,7 +54,7 @@ export default function App({ logo }) {
     </header>
     <main>
       <HeroStage logo={logo} zh={zh} guide={guide}/>
-      <Product t={t} zh={zh}/>
+      <Product t={t}/>
       <div className="axi-product">
         <section className="axi-start" id="download">
           <div className="axi-shell">
