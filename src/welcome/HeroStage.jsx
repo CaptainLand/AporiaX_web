@@ -1,4 +1,5 @@
 import { useRef } from "react";
+import { version, installerUrl } from "../release.js";
 import { useWelcomeEffects } from "./useWelcomeEffects.js";
 
 export default function HeroStage({ logo, zh, guide }) {
@@ -24,7 +25,7 @@ export default function HeroStage({ logo, zh, guide }) {
         <span>{zh ? "每一步可见，每处修改可回退。" : "Every step visible, every edit reversible."}</span>
       </p>
       <div className="welcome-actions">
-        <a className="ink-button welcome-primary" href="#download"><span>{zh ? "Windows 本地版 · 预告" : "Windows · Coming soon"}</span><span aria-hidden="true">↓</span></a>
+        <a className="ink-button welcome-primary" href={installerUrl}><span>{zh ? "下载 Windows 版" : "Windows x64"} · {version}</span><span aria-hidden="true">↓</span></a>
         <a className="welcome-secondary" href={guide}>{zh ? "使用教程" : "Guide (中文)"} <span aria-hidden="true">→</span></a>
       </div>
     </div>

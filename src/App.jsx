@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import HeroStage from "./welcome/HeroStage.jsx";
 import Product from "./Product.jsx";
 import { copy } from "./product.json";
+import { version, installerUrl, releaseUrl, checksumUrl } from "./release.js";
 
 const base = import.meta.env.BASE_URL;
 const guide = base + "guide/";
@@ -59,19 +60,19 @@ export default function App({ logo }) {
           <div className="axi-shell">
             <div className="axi-start-heading">
               <div><p className="axi-kicker">{t.startKicker}</p><h2>{t.startTitle}</h2></div>
-              <a className="axi-button" href={guide+"#api-key"}>{zh ? "连接模型" : "Connect a model"} ↗</a>
+              <a className="axi-button" href={installerUrl}>{zh ? "下载 Windows 版" : "Download for Windows"} · {version} ↓</a>
             </div>
             <div className="axi-release-note">
-              <p><strong>AporiaX Local / Windows x64</strong>
-                <span>{zh ? "本地版安装包准备中。你可以先了解如何使用自己的 API 或本地模型。" : "The local installer is not available yet. Learn how to connect your API or a local model."}</span>
+              <p><strong>AporiaX Local {version} / Windows x64</strong>
+                <span>{zh ? "安装包未签名，可通过 " : "Unsigned installer. Verify with "}<a href={checksumUrl}>SHA-256</a>{zh ? " 校验。安装后请" : ". After installation, "}<a href={guide+"#api-key"}>{zh ? "连接自己的模型" : "connect your model"}</a>{zh ? "。" : "."}</span>
               </p>
-              <a className="axi-text-link" href={guide}>{guideText} ↗</a>
+              <a className="axi-text-link" href={releaseUrl}>{zh ? "发布说明" : "Release notes"} ↗</a>
             </div>
             <p className="axi-privacy">{t.privacy}</p>
           </div>
         </section>
       </div>
     </main>
-    <footer><Brand /><span>Local-first Agent Runtime · {zh ? "源码可用许可" : "Source Available"}</span><a href={guide}>{guideText}</a></footer>
+    <footer><Brand /><span>Local {version} · {zh ? "源码可用许可" : "Source Available"}</span><a href={guide}>{guideText}</a></footer>
   </div>;
 }

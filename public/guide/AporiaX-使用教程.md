@@ -302,7 +302,7 @@ Builder 并发可选 **0 / 1 / 2 / 3 / 4 / 6，默认 2**。这是同时运行�
 
 反馈问题时提供：软件版本、安装版/便携版、可重复操作步骤、错误正文，以及脱敏后的截图。避免上传真实 API Key、完整私人会话和机密项目。
 
-- [本地版进度](../#download)
+- [下载本地版](../#download)
 - [提交问题](https://github.com/CaptainLand/AporiaX/issues)
 - [项目源码与说明](https://github.com/CaptainLand/AporiaX)
 

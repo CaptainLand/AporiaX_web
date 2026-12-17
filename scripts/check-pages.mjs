@@ -2,7 +2,13 @@ import assert from "node:assert/strict";
 import { readFile, readdir, access } from "node:fs/promises";
 import { join } from "node:path";
 
-const routes = /(?:\/authorize\/desktop|\/auth\/|\/api\/|\/account\/|desktop_authorize|AuthProvider|Aporia Cloud|VITE_APORIA_API_URL|登录 Aporia|创建账号|打开账户|releases\/latest)/i;
+import { installerUrl, releaseUrl, checksumUrl, version } from "../src/release.js";
+const root = "https://github.com/CaptainLand/AporiaX/releases";
+assert.equal(installerUrl, root+"/download/local-v"+version+"/AporiaX-Local-Setup-"+version+"-x64.exe");
+assert.equal(releaseUrl, root+"/tag/local-v"+version);
+assert.equal(checksumUrl, root+"/download/local-v"+version+"/SHA256SUMS-"+version+".txt");
+
+const routes = /(?:\/authorize\/desktop|\/auth\/|\/api\/|\/account\/|desktop_authorize|AuthProvider|Aporia Cloud|安装包准备中|Coming soon|VITE_APORIA_API_URL|登录 Aporia|创建账号|打开账户|releases\/latest)/i;
 const index = await readFile("dist/index.html","utf8");
 assert(index.includes('/AporiaX_web/assets/'), "Check the GitHub Pages base path");
 assert((await readFile("dist/guide/index.html","utf8")).includes('id="api-key"'));
